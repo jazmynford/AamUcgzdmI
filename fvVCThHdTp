@@ -1,0 +1,14 @@
+import random
+
+options = ['A', 'B', 'C', 'D', 'E']
+
+def random_choice():
+    return random.choice(options)
+
+for i in range(10):
+    print(f"Question {i+1}: What is the correct answer?")
+    print(f"A. {random_choice()}")
+    print(f"B. {random_choice()}")
+    print(f"C. {random_choice()}")
+    print(f"D. {random_choice()}")
+    print(f"E. {random_choice()}")
